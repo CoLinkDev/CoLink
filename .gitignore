@@ -4,3 +4,13 @@ AGENTS.local.md
 **/AGENTS.local.md
 temp/
 .temp/
+
+# Component repositories (independent git repos under CoLinkDev/)
+/CoLinkAssets/
+/CoLinkDev.github.io/
+/CoLinkProtocol/
+/colink-android/
+/colink-castboard/
+/colink-desktop/
+/colink-server/
+/colink-ws-debugger/
