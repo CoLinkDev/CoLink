@@ -33,7 +33,7 @@ Funktionen für Fernzugriff und Steuerung hängen von Client-Version, Plattformf
 | Plattformunterstützung | App | Status |
 |------|------|------|
 | Windows | colink-desktop | ✅ Verfügbar |
-| macOS | colink-desktop | 🚧 Bald verfügbar |
+| macOS | colink-desktop | ✅ Verfügbar |
 | Linux | colink-desktop | ✅ Verfügbar |
 | Android | colink-android | ✅ Verfügbar |
 | iOS | colink-ios | 🚧 Geplant |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | Plattform | Download |
 |----------|----------|
 | Windows | [Aktuelles Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [Aktuelles Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [Aktuelles Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [Aktuelles Release](https://github.com/CoLinkDev/colink-android/releases/latest) |
 

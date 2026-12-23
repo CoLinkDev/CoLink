@@ -33,7 +33,7 @@ Las funciones de acceso remoto y control dependen de la versión del cliente, la
 | Plataforma compatible | Aplicación | Estado |
 |------|------|------|
 | Windows | colink-desktop | ✅ Disponible |
-| macOS | colink-desktop | 🚧 Próximamente |
+| macOS | colink-desktop | ✅ Disponible |
 | Linux | colink-desktop | ✅ Disponible |
 | Android | colink-android | ✅ Disponible |
 | iOS | colink-ios | 🚧 Planificado |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | Plataforma | Descarga |
 |----------|----------|
 | Windows | [Última versión](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [Última versión](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [Última versión](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [Última versión](https://github.com/CoLinkDev/colink-android/releases/latest) |
 

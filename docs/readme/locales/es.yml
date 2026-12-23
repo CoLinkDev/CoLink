@@ -39,7 +39,7 @@ platforms:
     status: ✅ Disponible
   - name: macOS
     app: colink-desktop
-    status: 🚧 Próximamente
+    status: ✅ Disponible
   - name: Linux
     app: colink-desktop
     status: ✅ Disponible
@@ -77,9 +77,11 @@ quick_start:
   latest_release: Última versión
   downloads:
   - Windows
+  - macOS
   - Linux
   - Android
   download_repositories:
+  - colink-desktop
   - colink-desktop
   - colink-desktop
   - colink-android

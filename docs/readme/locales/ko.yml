@@ -39,7 +39,7 @@ platforms:
     status: ✅ 사용 가능
   - name: macOS
     app: colink-desktop
-    status: 🚧 곧 제공
+    status: ✅ 사용 가능
   - name: Linux
     app: colink-desktop
     status: ✅ 사용 가능
@@ -77,9 +77,11 @@ quick_start:
   latest_release: 최신 릴리스
   downloads:
   - Windows
+  - macOS
   - Linux
   - Android
   download_repositories:
+  - colink-desktop
   - colink-desktop
   - colink-desktop
   - colink-android

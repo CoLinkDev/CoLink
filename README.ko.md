@@ -33,7 +33,7 @@ CoLink은 일상적인 동기화, 원격 액세스, 기기 제어를 하나의 �
 | 지원 플랫폼 | 앱 | 상태 |
 |------|------|------|
 | Windows | colink-desktop | ✅ 사용 가능 |
-| macOS | colink-desktop | 🚧 곧 제공 |
+| macOS | colink-desktop | ✅ 사용 가능 |
 | Linux | colink-desktop | ✅ 사용 가능 |
 | Android | colink-android | ✅ 사용 가능 |
 | iOS | colink-ios | 🚧 계획 중 |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | 플랫폼 | 다운로드 |
 |----------|----------|
 | Windows | [최신 릴리스](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [최신 릴리스](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [최신 릴리스](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [최신 릴리스](https://github.com/CoLinkDev/colink-android/releases/latest) |
 

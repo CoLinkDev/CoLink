@@ -33,7 +33,7 @@ Remote access and control features depend on the client version, platform capabi
 | Platform Support | App | Status |
 |------|------|------|
 | Windows | colink-desktop | ✅ Available |
-| macOS | colink-desktop | 🚧 Coming soon |
+| macOS | colink-desktop | ✅ Available |
 | Linux | colink-desktop | ✅ Available |
 | Android | colink-android | ✅ Available |
 | iOS | colink-ios | 🚧 Planned |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | Platform | Download |
 |----------|----------|
 | Windows | [Latest Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [Latest Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [Latest Release](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [Latest Release](https://github.com/CoLinkDev/colink-android/releases/latest) |
 

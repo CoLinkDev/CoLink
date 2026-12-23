@@ -33,7 +33,7 @@ CoLink 是一款跨平台裝置互聯工具，將日常同步、遠端存取和�
 | 平台支援 | 應用程式 | 狀態 |
 |------|------|------|
 | Windows | colink-desktop | ✅ 可用 |
-| macOS | colink-desktop | 🚧 即將可用 |
+| macOS | colink-desktop | ✅ 可用 |
 | Linux | colink-desktop | ✅ 可用 |
 | Android | colink-android | ✅ 可用 |
 | iOS | colink-ios | 🚧 規劃中 |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | 平台 | 下載 |
 |----------|----------|
 | Windows | [最新版本](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [最新版本](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [最新版本](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [最新版本](https://github.com/CoLinkDev/colink-android/releases/latest) |
 

@@ -33,7 +33,7 @@ CoLink — кроссплатформенный инструмент для св
 | Поддержка платформ | Приложение | Статус |
 |------|------|------|
 | Windows | colink-desktop | ✅ Доступно |
-| macOS | colink-desktop | 🚧 Скоро |
+| macOS | colink-desktop | ✅ Доступно |
 | Linux | colink-desktop | ✅ Доступно |
 | Android | colink-android | ✅ Доступно |
 | iOS | colink-ios | 🚧 В планах |
@@ -71,6 +71,7 @@ https://www.youtube.com/watch?v=w7pMdKMIfjg
 | Платформа | Загрузка |
 |----------|----------|
 | Windows | [Последний релиз](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
+| macOS | [Последний релиз](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Linux | [Последний релиз](https://github.com/CoLinkDev/colink-desktop/releases/latest) |
 | Android | [Последний релиз](https://github.com/CoLinkDev/colink-android/releases/latest) |
 
